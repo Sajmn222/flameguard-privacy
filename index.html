@@ -14,7 +14,7 @@
 <body>
 
 <h1>FlameGuard — Zásady ochrany osobných údajov</h1>
-<p><em>Platné od 15. júla 2026</em></p>
+<p><em>Platné od 1. decembra 2026 (predchádzajúca verzia z 15. júla 2026)</em></p>
 
 <p>FlameGuard je aplikácia pre dobrovoľné hasičské zbory na vyhlasovanie a evidenciu výjazdov.
 Túto stránku prevádzkuje jej vývojár (kontakt nižšie).</p>
@@ -22,29 +22,46 @@ Túto stránku prevádzkuje jej vývojár (kontakt nižšie).</p>
 <h2>Aké údaje appka zbiera</h2>
 <ul>
   <li><strong>E-mail a meno</strong> — pri registrácii, na identifikáciu člena v jednotke.</li>
+  <li><strong>Telefónne číslo</strong> — povinné pri registrácii. Slúži na SMS výzvu: keď niekto
+    z jednotky nemá internet, veliteľ alebo jeho zástupca mu pošle výzvu obyčajnou SMS. SMS posiela
+    veliteľ zo <strong>svojho vlastného telefónu</strong> (appka mu len predvyplní správu), nie appka ani server.
+    Číslo môžeš kedykoľvek zmeniť v appke.</li>
   <li><strong>Push notifikačný token (FCM)</strong> — aby appka vedela doručiť poplach na tvoj telefón.</li>
-  <li><strong>Odpovede na výjazdy</strong> — či prídeš, za ako dlho, alebo že nemôžeš; a časová značka odpovede.</li>
-  <li><strong>Príslušnosť k jednotke a rola</strong> (hasič / zástupca / veliteľ) v rámci tvojho zboru.</li>
+  <li><strong>Odpovede na výjazdy</strong> — či prídeš, za ako dlho, alebo že nemôžeš; a časová značka odpovede.
+    Pri výjazde aj čas a meno toho, kto potvrdil výjazd auta.</li>
+  <li><strong>Príslušnosť k jednotke a rola</strong> (hasič / strojník / zástupca / veliteľ, príznak „šoféruje“) v rámci tvojho zboru.</li>
+  <li><strong>Typ telefónu</strong> (Android alebo iPhone) — aby poplach odišiel správnym spôsobom.</li>
 </ul>
 
-<p>Appka nezbiera polohu, kontakty, fotky ani žiadne iné dáta z telefónu nad rámec vyššie uvedeného.</p>
+<p>Appka nezbiera polohu, nečíta tvoje kontakty, fotky ani žiadne iné dáta z telefónu nad rámec vyššie uvedeného.</p>
 
 <h2>Na čo sa údaje používajú</h2>
 <p>Výhradne na fungovanie appky: doručenie poplachu členom jednotky, zobrazenie zoznamu členov
-a ich odpovedí veliteľovi, a evidenciu výjazdov (napr. pre výkaz zboru).</p>
+a ich odpovedí veliteľovi, a evidenciu výjazdov (napr. pre výkaz zboru). Telefónne číslo len na
+SMS výzvu v rámci tvojej jednotky. Nič z toho sa nepoužíva na reklamu ani marketing.</p>
+
+<h2>Právny základ</h2>
+<p>Údaje spracúvame, lebo sú potrebné na to, aby appka fungovala ako poplachový systém tvojho zboru
+(čl. 6 ods. 1 písm. b) GDPR — plnenie zmluvy, teda používanie služby), a v oprávnenom záujme zboru
+zvolať hasičov k zásahu aj vtedy, keď nejde internet (čl. 6 ods. 1 písm. f) GDPR — SMS výzva).</p>
 
 <h2>S kým sa údaje zdieľajú</h2>
 <p>Dáta sú uložené u <strong>Google Firebase</strong> (Cloud Firestore, Firebase Authentication,
 Firebase Cloud Messaging) — appka beží nad touto infraštruktúrou ako technický poskytovateľ.
+Na iPhone doručuje poplach aj <strong>Apple</strong> (Apple Push Notification service).
+SMS výzvu doručuje mobilný operátor veliteľa.
 Dáta sa nepredávajú a nezdieľajú s žiadnou treťou stranou na reklamné ani iné komerčné účely.
-Údaje vidia len členovia tej istej stanice/zboru (v appke), nikto mimo nej.</p>
+Údaje (vrátane telefónneho čísla) vidia len členovia tej istej stanice/zboru v appke, nikto mimo nej.</p>
 
 <h2>Ako dlho sa údaje uchovávajú</h2>
 <p>Kým je účet aktívny. Vymazanie účtu a s ním spojených údajov si môžeš vyžiadať e-mailom
 (kontakt nižšie) — vymažeme ich do 30 dní.</p>
 
 <h2>Tvoje práva</h2>
-<p>Máš právo na prístup k svojim údajom, ich opravu alebo vymazanie. Napíš na e-mail nižšie.</p>
+<p>Máš právo na prístup k svojim údajom, ich opravu alebo vymazanie, na obmedzenie spracúvania,
+na prenosnosť a máš právo namietať proti spracúvaniu. Napíš na e-mail nižšie. Ak si myslíš, že s údajmi
+nenarábame správne, môžeš podať sťažnosť na Úrad na ochranu osobných údajov SR
+(<a href="https://dataprotection.gov.sk">dataprotection.gov.sk</a>).</p>
 
 <h2>Zmeny týchto zásad</h2>
 <p>Ak sa zásady zmenia, dátum na začiatku stránky sa aktualizuje.</p>
