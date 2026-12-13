@@ -38,6 +38,11 @@ e-mail <a href="mailto:simon.turcina@gmail.com">simon.turcina@gmail.com</a>.</p>
   <li><strong>Push notifikačný token (FCM)</strong> — aby appka vedela doručiť poplach na tvoj telefón.</li>
   <li><strong>Odpovede na výjazdy</strong> — či prídeš, za ako dlho, alebo že nemôžeš; a časová značka odpovede.
     Pri výjazde aj čas a meno toho, kto potvrdil výjazd auta.</li>
+  <li><strong>Naplánované akcie</strong> (cvičenie, brigáda) — dátum, čas, miesto a popis, ktoré zadá veliteľ,
+    a tvoja odpoveď Prídem/Neprídem. Server ti podľa nich pošle pripomienky (deň vopred a pred začiatkom).</li>
+  <li><strong>Technické údaje o doručení</strong> — verzia appky, či sa poplach podarilo odoslať na tvoj telefón
+    (veliteľ vidí, koľkým ľuďom poplach odišiel) a čas poslednej skúšobnej sirény.
+    Výsledky „Kontroly telefónu“ (autoštart, šetrenie batérie a pod.) ostávajú len v tvojom telefóne.</li>
   <li><strong>Príslušnosť k jednotke a rola</strong> (hasič / strojník / zástupca / veliteľ, príznak „šoféruje“) v rámci tvojho zboru.</li>
   <li><strong>Typ telefónu</strong> (Android alebo iPhone) — aby poplach odišiel správnym spôsobom.</li>
   <li><strong>Záznam o zásahu</strong> — ak ho veliteľ alebo zástupca vyplní: adresa udalosti, meno,
@@ -48,12 +53,15 @@ e-mail <a href="mailto:simon.turcina@gmail.com">simon.turcina@gmail.com</a>.</p>
     jednotky ich dostane prevádzkovateľ e-mailom), stav skúšobnej verzie alebo predplatného.</li>
 </ul>
 
-<p>Appka nezbiera polohu, nečíta tvoje kontakty, fotky ani žiadne iné dáta z telefónu nad rámec vyššie uvedeného.</p>
+<p>Appka nezbiera polohu, nečíta tvoje kontakty, fotky ani žiadne iné dáta z telefónu nad rámec vyššie uvedeného.
+Tlačidlo <strong>Pridať do kalendára</strong> pri naplánovanej akcii len zapíše udalosť do kalendára v tvojom
+telefóne, keď naň ťukneš; appka tvoj kalendár nečíta a nič z neho neposiela.</p>
 
 <h2>Na čo sa údaje používajú</h2>
 <p>Výhradne na fungovanie appky: doručenie poplachu členom jednotky, zobrazenie zoznamu členov
 a ich odpovedí veliteľovi, evidenciu výjazdov a záznamov o zásahu (napr. pre výkaz zboru)
-a schvaľovanie a predplatné jednotiek. Telefónne číslo len na
+pripomienky naplánovaných cvičení a brigád, kontrolu, či poplach naozaj odišiel,
+ochranu pred zneužitím (App Check) a schvaľovanie a predplatné jednotiek. Telefónne číslo len na
 SMS výzvu v rámci tvojej jednotky. Nič z toho sa nepoužíva na reklamu ani marketing.</p>
 
 <h2>Právny základ</h2>
@@ -70,6 +78,10 @@ poskytovateľ (sprostredkovateľ). Databáza a serverové funkcie bežia v <stro
 (Belgicko/Holandsko). Prihlásenie cez Google (na Androide) zabezpečuje <strong>Google</strong>.
 E-maily o schválení jednotky posiela prevádzkovateľ cez službu <strong>Gmail</strong>.
 Na iPhone doručuje poplach aj <strong>Apple</strong> (Apple Push Notification service).
+Ochranu pred zneužitím (Firebase App Check) zabezpečujú <strong>Google Play Integrity</strong> na Androide
+a <strong>Apple App Attest</strong> na iPhone: overujú, že požiadavka prichádza z pravej appky FlameGuard
+na skutočnom telefóne. Pri tom Google alebo Apple spracúvajú technické údaje o appke a zariadení,
+nie tvoje meno ani obsah výjazdov.
 SMS výzvu doručuje mobilný operátor veliteľa.
 Dáta sa nepredávajú a nezdieľajú s žiadnou treťou stranou na reklamné ani iné komerčné účely.
 Údaje (vrátane telefónneho čísla) vidia len členovia tej istej stanice/zboru v appke, nikto mimo nej.</p>
