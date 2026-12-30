@@ -14,7 +14,7 @@
 <body>
 
 <h1>FlameGuard — Zásady ochrany osobných údajov</h1>
-<p><em>Platné od 15. decembra 2026 (predchádzajúce verzie z 1. decembra 2026 a 15. júla 2026)</em></p>
+<p><em>Platné od 30. decembra 2026 (predchádzajúce verzie z 15. decembra 2026, 1. decembra 2026 a 15. júla 2026)</em></p>
 
 <p>FlameGuard je aplikácia pre dobrovoľné hasičské zbory na vyhlasovanie a evidenciu výjazdov.</p>
 
@@ -43,6 +43,12 @@ e-mail <a href="mailto:simon.turcina@gmail.com">simon.turcina@gmail.com</a>.</p>
   <li><strong>Technické údaje o doručení</strong> — verzia appky, či sa poplach podarilo odoslať na tvoj telefón
     (veliteľ vidí, koľkým ľuďom poplach odišiel) a čas poslednej skúšobnej sirény.
     Výsledky „Kontroly telefónu“ (autoštart, šetrenie batérie a pod.) ostávajú len v tvojom telefóne.</li>
+  <li><strong>Hlásenia o páde appky</strong> — keď appka spadne alebo sa v nej vyskytne chyba (napr. sa
+    nespustí siréna), odošle sa technický popis chyby, model telefónu, verzia systému a appky, čas
+    a náhodný identifikátor inštalácie. Slúži aj na zistenie, u koľkých inštalácií appka funguje bez pádu.
+    Tvoje meno, e-mail, telefón ani obsah výjazdov k hláseniu nepridávame.</li>
+  <li><strong>Neprítomnosť („Som preč“)</strong> — ak si ju zadáš: dátum od a do, aby veliteľ vedel, s kým
+    nemá rátať. Dôvod sa nezadáva. Vidí ju len veliteľ, zástupca a ty; kedykoľvek ju môžeš zrušiť.</li>
   <li><strong>Príslušnosť k jednotke a rola</strong> (hasič / strojník / zástupca / veliteľ, príznak „šoféruje“) v rámci tvojho zboru.</li>
   <li><strong>Typ telefónu</strong> (Android alebo iPhone) — aby poplach odišiel správnym spôsobom.</li>
   <li><strong>Záznam o zásahu</strong> — ak ho veliteľ alebo zástupca vyplní: adresa udalosti, meno,
@@ -70,13 +76,15 @@ telefóne, keď naň ťukneš; appka tvoj kalendár nečíta a nič z neho nepos
 <p>Výhradne na fungovanie appky: doručenie poplachu členom jednotky, zobrazenie zoznamu členov
 a ich odpovedí veliteľovi, evidenciu výjazdov a záznamov o zásahu (napr. pre výkaz zboru)
 pripomienky naplánovaných cvičení a brigád, upozornenia na končiace platnosti, kontrolu, či poplach naozaj odišiel,
-ochranu pred zneužitím (App Check) a schvaľovanie a predplatné jednotiek. Telefónne číslo len na
+prehľad o neprítomných hasičoch, hľadanie a opravu chýb appky, ochranu pred zneužitím (App Check) a schvaľovanie a predplatné jednotiek. Telefónne číslo len na
 SMS výzvu v rámci tvojej jednotky. Nič z toho sa nepoužíva na reklamu ani marketing.</p>
 
 <h2>Právny základ</h2>
 <p>Údaje spracúvame, lebo sú potrebné na to, aby appka fungovala ako poplachový systém tvojho zboru
 (čl. 6 ods. 1 písm. b) GDPR — plnenie zmluvy, teda používanie služby), a v oprávnenom záujme zboru
 zvolať hasičov k zásahu aj vtedy, keď nejde internet (čl. 6 ods. 1 písm. f) GDPR — SMS výzva).
+Hlásenia o páde appky spracúvame v oprávnenom záujme, aby poplachová appka fungovala spoľahlivo
+(čl. 6 ods. 1 písm. f) GDPR).
 Záznamy o zásahu spracúva zbor na plnenie svojich úloh pri ochrane pred požiarmi; právny základ
 určuje zbor ako ich prevádzkovateľ.</p>
 
@@ -91,12 +99,13 @@ Ochranu pred zneužitím (Firebase App Check) zabezpečujú <strong>Google Play 
 a <strong>Apple App Attest</strong> na iPhone: overujú, že požiadavka prichádza z pravej appky FlameGuard
 na skutočnom telefóne. Pri tom Google alebo Apple spracúvajú technické údaje o appke a zariadení,
 nie tvoje meno ani obsah výjazdov.
+Hlásenia o páde appky spracúva služba <strong>Firebase Crashlytics</strong> (Google).
 SMS výzvu doručuje mobilný operátor veliteľa.
 Dáta sa nepredávajú a nezdieľajú s žiadnou treťou stranou na reklamné ani iné komerčné účely.
 Údaje (vrátane telefónneho čísla) vidia len členovia tej istej stanice/zboru v appke, nikto mimo nej.</p>
 
 <h2>Prenos údajov mimo EÚ</h2>
-<p>Google a Apple sú spoločnosti so sídlom v USA. Niektoré služby (prihlásenie, doručovanie notifikácií)
+<p>Google a Apple sú spoločnosti so sídlom v USA. Niektoré služby (prihlásenie, doručovanie notifikácií, hlásenia o páde appky)
 môžu údaje spracúvať aj mimo EÚ. Takýto prenos je chránený rámcom ochrany údajov medzi EÚ a USA
 (EU-U.S. Data Privacy Framework), ku ktorému sú tieto spoločnosti pripojené, a štandardnými
 zmluvnými doložkami Európskej komisie.</p>
@@ -106,6 +115,8 @@ zmluvnými doložkami Európskej komisie.</p>
   <li><strong>Účet</strong> (meno, e-mail, telefón, token): kým je účet aktívny. Účet zmažeš priamo
     v appke tlačidlom <strong>Zmazať účet</strong> na hlavnej obrazovke; údaje účtu sa zmažú hneď.
     Ak appku už nemáš, napíš na e-mail nižšie a účet zmažeme do 30 dní.</li>
+  <li><strong>Hlásenia o páde appky</strong>: 90 dní, potom ich Google vymaže.</li>
+  <li><strong>Neprítomnosť („Som preč“)</strong>: kým ju nezmeníš alebo nezrušíš, najdlhšie kým máš účet.</li>
   <li><strong>História výjazdov a záznamy o zásahu</strong> (vrátane tvojich odpovedí pri výjazdoch):
     ostávajú zboru ako evidencia, aj keď si účet zmažeš, kým ich zbor používa appku.
     Keď zbor appku prestane používať, na jeho žiadosť ich vymažeme hneď, inak najneskôr
